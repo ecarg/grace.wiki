@@ -1,1 +1,1 @@
-[[How we work]]
+[[How we co-work]]
